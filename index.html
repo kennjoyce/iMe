@@ -503,20 +503,20 @@ footer{background:rgba(0,0,8,.9);backdrop-filter:blur(16px);border-top:1px solid
   <div class="pf-card fade-in visible">
     <div>
       <div class="pf-logo" role="img" aria-label="Pathfinder">Pathfinder</div>
-      <div class="section-label">iMe at work · For Irish students and parents</div>
+      <div class="section-label" id="pfLabel">iMe at work · For Irish students and parents</div>
       <h2 class="section-title">The live CAO and careers tutor.</h2>
-      <p class="section-intro">Introducing Kenn Pathfinder, every 6th year&rsquo;s personal live career tutor. Kenn is an AI tutor who finds out what each student might love, then links them with the CAO courses they could apply for. All it takes is a live, face-to-face conversation on screen.</p>
+      <p class="section-intro">Does your 6th year know what to put down on the CAO? Introducing Kenn Pathfinder, every 6th year&rsquo;s personal live career tutor. Kenn is an AI tutor who finds out what each student might love, then links them with the CAO courses they could apply for. All it takes is a live, face-to-face conversation on screen.</p>
       <div class="pf-points">
         <div class="pf-point">60 minutes live with Kenn, their AI tutor, to talk it all through</div>
         <div class="pf-point">Personal findings and a career report they can share with you</div>
         <div class="pf-point">CAO course matches with points from the official CAO lists</div>
-        <div class="pf-point">Makes a thoughtful gift for a 6th year: a gift code by email, with a card to print</div>
+        <div class="pf-point">The first minute live with Kenn is free, so they can try it before you pay</div>
       </div>
       <div class="pf-offer">
         <div class="pf-price">WhatToStudy.ie · Introductory offer €99.99</div>
-        <div class="pf-small">One-time payment. Try a free live sample first.</div>
+        <div class="pf-small">One-time payment, after a free live minute.</div>
         <a class="pf-btn" href="https://whattostudy.ie" target="_blank" rel="noopener">Try Pathfinder free</a>
-        <a class="pf-btn2" href="https://whattostudy.ie/pathfinder/gift.html" target="_blank" rel="noopener">Give it as a gift</a>
+        <a class="pf-btn2" href="https://whattostudy.ie/pathfinder/example.html" target="_blank" rel="noopener">See an example report</a>
       </div>
     </div>
     <div class="pf-media" role="img" aria-label="A student talking live with Kenn, the Pathfinder AI tutor">
@@ -525,6 +525,8 @@ footer{background:rgba(0,0,8,.9);backdrop-filter:blur(16px);border-top:1px solid
     </div>
   </div>
 </section>
+<script>/* CAO closing date line: goes back to the usual wording by itself after 1 Feb 2027, 5pm */
+if(Date.now()<Date.parse('2027-02-01T17:00:00Z'))document.getElementById('pfLabel').textContent='The CAO closes on 1 February at 5pm';</script>
 
 <!-- HERO -->
 <section class="hero">
